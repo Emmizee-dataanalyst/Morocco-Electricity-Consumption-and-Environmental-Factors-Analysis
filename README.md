@@ -4,7 +4,7 @@ An analysis of 10-minute electricity consumption readings for three power zones,
 
 Contents
 File	Purpose
-analysis.ipynb	The full analysis notebook (Tasks 1 to 6), run top to bottom
+analysis.ipynb	The full analysis notebook, run top to bottom
 data/electricity_data.csv	The raw dataset (not modified)
 data/morocco_electricity_clean.csv	Cleaned dataset the notebook writes in Task 2
 figures/	Saved charts (created by the notebook)
